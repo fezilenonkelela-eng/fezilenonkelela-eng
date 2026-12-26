@@ -92,7 +92,9 @@ These profile statistics are generated from public GitHub activity and may chang
 
 <div align="center">
 
-[![Fezile's GitHub stats](https://github-readme-stats.vercel.app/api?username=fezilenonkelela-eng&show_icons=true&hide_title=true&theme=transparent&hide_border=true)](https://github.com/fezilenonkelela-eng)
+[![GitHub followers](https://img.shields.io/github/followers/fezilenonkelela-eng?style=flat-square&label=GitHub%20followers)](https://github.com/fezilenonkelela-eng)
+[![Profile repository stars](https://img.shields.io/github/stars/fezilenonkelela-eng/fezilenonkelela-eng?style=flat-square&label=Profile%20repository%20stars)](https://github.com/fezilenonkelela-eng/fezilenonkelela-eng)
+[![GitHub contributions](https://img.shields.io/badge/Activity-view%20GitHub%20profile-234E70?style=flat-square)](https://github.com/fezilenonkelela-eng?tab=overview)
 
 </div>
 
